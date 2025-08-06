@@ -6,12 +6,12 @@ using System.Windows;
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
 
-[assembly: AssemblyTitle("Switcheroo")]
+//[assembly: AssemblyTitle("Switcheroo")]
 [assembly: AssemblyDescription("")]
-[assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("Switcheroo")]
-[assembly: AssemblyCopyright("Copyright ©  2009, 2010, 2014")]
+//[assembly: AssemblyConfiguration("")]
+//[assembly: AssemblyCompany("")]
+//[assembly: AssemblyProduct("Switcheroo")]
+//[assembly: AssemblyCopyright("Copyright ©  2009, 2010, 2014")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
@@ -52,5 +52,5 @@ using System.Windows;
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
 
-[assembly: AssemblyVersion("0.0.0.0")]
-[assembly: AssemblyFileVersion("0.0.0.0")]
+//[assembly: AssemblyVersion("0.0.0.0")]
+//[assembly: AssemblyFileVersion("0.0.0.0")]
